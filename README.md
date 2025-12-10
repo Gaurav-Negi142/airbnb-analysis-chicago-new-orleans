@@ -1,0 +1,1 @@
+This project presents a comparative analysis of Airbnb listings in New Orleans and Chicago, focusing on key factors such as pricing, availability trends, room types, and neighborhood patterns. Using Tableau, I created an interactive dashboard that allows users to explore how both cities differ in terms of market behavior and listing characteristics.
